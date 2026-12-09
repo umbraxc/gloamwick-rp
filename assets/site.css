@@ -1,4 +1,4 @@
-/* Gloamwick RP site. Candlelit dark with parchment surfaces. */
+/* The Royal Academy site. Candlelit dark with parchment surfaces. */
 :root {
   --ink: #0c1019; --velvet: #151a27; --brass: #b08d57; --gold: #e3c27a; --parchment: #efe4cc; --dust: #a89d86;
   --oxblood: #5a1a22; --ink-text: #2b2017; --ink-faded: #6b5a44; --line: rgba(176,141,87,.35);
@@ -77,3 +77,6 @@ footer { text-align: center; padding: 3rem 20px 4rem; border-top: 1px solid var(
 footer p { margin: 0; }
 footer .fine { max-width: 70ch; font-size: .85rem; }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+.hero h1 .the { display: block; font-size: .32em; letter-spacing: .5em; color: var(--brass); margin-bottom: .1em; }
+.hero h1 { font-size: clamp(2.6rem, 8vw, 5.2rem); }
