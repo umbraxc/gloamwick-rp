@@ -1,0 +1,79 @@
+/* Gloamwick RP site. Candlelit dark with parchment surfaces. */
+:root {
+  --ink: #0c1019; --velvet: #151a27; --brass: #b08d57; --gold: #e3c27a; --parchment: #efe4cc; --dust: #a89d86;
+  --oxblood: #5a1a22; --ink-text: #2b2017; --ink-faded: #6b5a44; --line: rgba(176,141,87,.35);
+  --f-display: "IM Fell English SC", Georgia, serif; --f-italic: "IM Fell English", Georgia, serif; --f-body: "EB Garamond", Garamond, Georgia, serif;
+  color-scheme: dark;
+}
+* { box-sizing: border-box; }
+html { background: var(--ink); scroll-behavior: smooth; }
+body { margin: 0; background: var(--ink); color: var(--parchment); font: 400 1.125rem/1.6 var(--f-body); }
+a { color: var(--gold); }
+h1, h2, h3 { font-family: var(--f-display); font-weight: 400; margin: 0; text-wrap: balance; }
+.eyebrow { font-family: var(--f-display); letter-spacing: .24em; font-size: .85rem; color: var(--brass); text-transform: uppercase; margin: 0; }
+.wrap { max-width: 1100px; margin: 0 auto; padding-inline: 20px; display: grid; gap: 1rem; }
+.narrow { max-width: 760px; }
+
+.hero { min-height: 92vh; display: grid; place-content: center; justify-items: center; text-align: center; gap: .8rem; padding: 4rem 20px;
+  background:
+    radial-gradient(50% 40% at 50% 38%, rgba(227,194,122,.16), transparent 70%),
+    radial-gradient(60% 50% at 15% 90%, rgba(90,26,34,.35), transparent 70%),
+    linear-gradient(180deg, #121828, var(--ink)); }
+.crest { width: clamp(140px, 22vw, 210px); height: auto; filter: drop-shadow(0 0 40px rgba(227,194,122,.25)); }
+.hero h1 { font-size: clamp(3rem, 10vw, 6rem); line-height: 1; text-shadow: 0 0 50px rgba(227,194,122,.25); }
+.hero h1 span { color: var(--gold); }
+.sub { font-family: var(--f-display); letter-spacing: .32em; color: var(--brass); margin: 0; font-size: clamp(.85rem, 2.2vw, 1.1rem); }
+.motto { font-family: var(--f-italic); font-style: italic; font-size: 1.35rem; margin: .4rem 0 0; }
+.motto small { display: block; font-family: var(--f-body); font-style: normal; color: var(--dust); font-size: 1rem; }
+.cta { display: flex; gap: 1.2rem; align-items: center; flex-wrap: wrap; justify-content: center; margin-top: 1.2rem; }
+.btn { display: inline-block; font-family: var(--f-display); letter-spacing: .1em; text-decoration: none; color: var(--parchment); border: 1px solid var(--brass); padding: .65rem 1.4rem; border-radius: 2px; background: transparent; cursor: pointer; font-size: 1rem; }
+.btn.primary { background: linear-gradient(180deg, #6e2230, var(--oxblood)); border-color: #8a2a38; }
+.btn:hover, .btn:focus-visible { border-color: var(--gold); outline: none; box-shadow: 0 0 0 3px rgba(227,194,122,.25); }
+.btn.small { padding: .3rem .8rem; font-size: .85rem; color: var(--ink-text); border-color: rgba(80,55,25,.6); }
+.status { color: var(--dust); display: inline-flex; align-items: center; gap: .5rem; }
+.status i { width: 10px; height: 10px; border-radius: 50%; background: #8fb07a; box-shadow: 0 0 10px #8fb07a; }
+
+.band { padding-block: 5rem; }
+.band.dark { background: linear-gradient(180deg, var(--ink), #121828 50%, var(--ink)); }
+.band h2 { font-size: clamp(1.9rem, 4.5vw, 2.8rem); color: var(--gold); }
+.lede { max-width: 65ch; color: #e6dcc6; margin: 0 0 1.5rem; }
+
+.paper {
+  color: var(--ink-text);
+  background:
+    radial-gradient(130% 120% at 50% 45%, transparent 55%, rgba(120,78,30,.4) 100%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .32 0 0 0 0 .18 0 0 0 .22 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"),
+    linear-gradient(170deg, #f2e6c9, #e2cfa3);
+  box-shadow: inset 0 0 0 1px rgba(120,80,30,.35), inset 0 0 26px rgba(110,70,25,.35), 0 18px 34px -16px rgba(0,0,0,.8);
+  border-radius: 2px;
+}
+.cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2rem; }
+.card { padding: 1.5rem 1.6rem; display: grid; gap: .5rem; align-content: start; min-width: 0; }
+.card h3 { font-size: 1.4rem; }
+.card p { margin: 0; color: var(--ink-faded); }
+.tag { justify-self: start; font-family: var(--f-display); font-size: .75rem; letter-spacing: .14em; padding: .1rem .55rem; border-radius: 2px; }
+.tag.live { background: #4d6b3a; color: #f2e6c9; }
+.tag.soon { border: 1px solid rgba(80,55,25,.6); color: #7a5a2c; }
+
+.houses { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin-top: 1rem; }
+.house { display: grid; gap: .2rem; padding: 2.4rem 1.4rem 1.6rem; text-align: center; border: 1px solid var(--line); border-radius: 3px; position: relative;
+  background: linear-gradient(180deg, var(--a), color-mix(in srgb, var(--a) 60%, black)); }
+.house::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 8px; background: repeating-linear-gradient(90deg, var(--b) 0 10px, transparent 10px 20px); }
+.house b { font-family: var(--f-display); font-weight: 400; font-size: 1.6rem; color: var(--b); }
+.house span { color: rgba(255,255,255,.8); }
+
+.steps { list-style: none; margin: 1rem 0 0; padding: 0; display: grid; gap: 1rem; counter-reset: s; }
+.steps li { padding: 1.3rem 1.5rem 1.3rem 4.2rem; position: relative; display: grid; gap: .35rem; counter-increment: s; }
+.steps li::before { content: counter(s, upper-roman); position: absolute; left: 1.3rem; top: 1.15rem; font-family: var(--f-display); font-size: 1.5rem; color: var(--oxblood); }
+.steps b { font-family: var(--f-display); font-weight: 400; font-size: 1.3rem; }
+.steps p { margin: 0; color: var(--ink-faded); }
+.steps a { color: var(--oxblood); }
+.copy { display: flex; gap: .6rem; align-items: center; flex-wrap: wrap; }
+.copy code { font: 600 1rem ui-monospace, Menlo, Consolas, monospace; background: rgba(80,55,25,.12); padding: .25rem .55rem; border-radius: 2px; word-break: break-all; }
+.fine { color: var(--dust); font-size: .95rem; }
+kbd { font-family: var(--f-display); font-size: .85rem; padding: 0 .4rem; border: 1px solid var(--brass); border-bottom-width: 2px; border-radius: 3px; color: var(--gold); }
+
+footer { text-align: center; padding: 3rem 20px 4rem; border-top: 1px solid var(--line); display: grid; justify-items: center; gap: .4rem; }
+footer p { margin: 0; }
+footer .fine { max-width: 70ch; font-size: .85rem; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
